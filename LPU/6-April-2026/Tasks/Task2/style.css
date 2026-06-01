@@ -1,0 +1,58 @@
+fieldset{
+    width: 400px;
+    margin:auto;
+    border-radius: 10px;
+    margin-top: 100px;
+    height: 550px;
+    background-color: white;
+
+}
+form{
+    
+}
+button{
+    padding:10px;
+    width: 500px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+#e{
+    height: 80px;
+    width: 500px;
+}
+body{
+    background-color: rgb(217, 248, 238);
+}
+#c{
+    width: 500px;
+    height: 30px;
+}
+#a{
+    height: 30px;
+    width: 235px; 
+    margin-right: 10px;
+}
+#b{
+    height: 30px;
+    width: 235px;
+}
+
+
+
+#spanbox
+{
+    border: 1px solid black;
+    padding: 10px 55px;
+    border-radius: 10px;
+    margin-right: 20px;
+    width: 250px;
+}
+#spans
+{
+    border: 1px solid black;
+    padding: 10px 55px;
+    border-radius: 10px;
+
+}

@@ -1,0 +1,26 @@
+.container{
+    display: flex;
+    border: 1px solid black;
+    height: 90vh;
+}
+h1{
+    text-align: center;
+}
+.side{
+    border: 1px solid black;
+    padding: 20px;
+    background-color: rgb(163, 159, 159);
+    box-sizing: border-box;
+    width: 200px;
+    
+}
+.main{
+   padding: 20px;
+   flex-grow: 1;
+   background-color: black;
+   color: white;
+   font-size: 25px;
+}
+h2{
+    margin-bottom: 12px;
+}

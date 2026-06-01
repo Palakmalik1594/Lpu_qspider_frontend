@@ -1,0 +1,48 @@
+/* div{
+    height: 200px;
+    width: 250px;
+    background-color: skyblue;
+}
+/* Tablet */
+/* @media(max-width:900px){
+    div{
+
+        background-color: green;
+    }
+}
+/* Mobile device */
+/* @media(max-width:600px){
+    div{
+        background-color: orangered;
+    }
+} */ 
+nav{
+display: flex;
+border: 1px solid black;
+justify-content: space-between;
+padding: 14px;
+background-color: rgb(31, 50, 15);
+color: white;
+}
+.menu{
+    
+}
+a{
+    text-decoration: none;
+    padding: 7px;
+    color: rgb(247, 244, 244);
+}
+@media(max-width:600px){
+    .menu{
+        display: none;
+    }
+    #ham{
+        display: block;
+    }
+}
+@media(max-width:1200px){
+    #ham{
+display: none;
+    }
+}
+

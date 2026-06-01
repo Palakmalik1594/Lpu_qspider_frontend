@@ -1,0 +1,66 @@
+/* div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+} */
+/* #parent{
+    height: 200px;
+    width: 400px;
+    border: 2px solid green;
+}
+#child{
+    border: 2px solid rgb(56, 18, 225);
+    height: 50%;
+    width: 50%;
+} */
+/* body{
+    height: 500px;
+    width: 500px;
+    border: 2px solid green;
+    
+}
+#children{
+    height: 50%;
+    width: 50%;
+    background-color: cornflowerblue;
+} */
+ /* div{
+    height: 150px;
+    width: 500px;
+    border: 2px solid black;
+    font-size: 10px;
+ }
+ h1{
+    font-size: 4em;
+ }
+ #head{
+    font-size: 40px;
+ } */
+  /* #Parent{
+    font-size: 20px;
+    border: 2px solid black;
+    height: 300px;
+    width: 600px;
+
+  }
+  #child{
+    font-size: 2em;
+  }
+  #grandchild{
+    font-size: 2em;
+  }
+  #check{
+    font-size: 80px;
+  } */
+/* h1{
+    font-size: 2rem;
+}
+#a{
+    font-size: 32px;
+} */
+ div{
+    height: 50vh;
+    width: 50vw;
+    border: 2px solid black;
+
+ }

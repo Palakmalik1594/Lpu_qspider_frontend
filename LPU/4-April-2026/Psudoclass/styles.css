@@ -1,0 +1,56 @@
+a:link{
+    color:bisque;
+    background-color:rgb(169, 131, 204);
+}
+a:visited{
+    color:rgb(234, 135, 6);
+    background-color: aquamarine;
+}
+a:active{
+    color: purple;
+}
+input:focus{
+    background-color: red;
+}
+button:hover{
+    background-color: pink;
+}
+#a{
+    /* color: rgb(0,255,0); */
+     /* color: rgb(255,0,0); */
+    /* color: rgb(0,0,255); */
+    /* hsl */
+    color:hsl(120, 100%, 50%);
+    /* hsla */
+    color: hsla(0, 100%, 50%, 0.1);
+
+}
+#e{
+    /* text-align: end; */
+    text-align: center;
+    /* text-align: start; */
+    text-transform: uppercase;
+    /* text-transform: lowercase;
+    text-transform: capitalize; */
+    letter-spacing: 20px;
+    /* letter-spacing: -10px; */
+    /* letter-spacing: 7px; */
+
+    word-spacing: 40px;
+    text-decoration: underline;
+    /* text-decoration: overline;
+    text-decoration: line-through; */
+
+    /* font family */
+    font-size: 40px; 
+    /* font-size: "medium";
+    font-size: x-large; */
+    font-weight: 500px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    /* Border Properties */
+    border: 5px solid rebeccapurple;
+    /* border: 10px dashed red;
+    border: 10px dotted red; */
+}
+

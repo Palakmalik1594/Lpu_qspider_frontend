@@ -1,0 +1,20 @@
+nav{
+    display: flex;
+    border:1px solid black;
+}
+#side{
+    border:1px solid black;
+    padding: 50px;
+    background-color: yellow;
+
+}
+@media(max-width:600px){
+    #side{
+        display: none;
+    }
+}
+#main{
+    background-color: pink;
+    flex-grow: 1;
+    padding: 30px;
+}

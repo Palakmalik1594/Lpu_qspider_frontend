@@ -1,0 +1,33 @@
+#a{
+    height: 100px;
+    width: 150px;
+    background-color: rgb(226, 166, 226);
+    color: white;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    text-align: center;
+    z-index: 3;
+}
+#n{
+    height: 100px;
+    width: 150px;
+    background-color: rgb(170, 219, 203);
+    color: white;
+    position: absolute;
+    top: 10px;
+    left: 50px;
+    text-align: center;
+    z-index: 2;
+}
+#h{
+    height: 100px;
+    width: 150px;
+    background-color: brown;
+    color: white;
+    position: absolute;
+    top: 80px;
+    left: 180px;
+    text-align: center;
+    z-index: 1;
+}

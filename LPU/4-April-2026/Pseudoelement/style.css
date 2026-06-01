@@ -1,0 +1,24 @@
+h1::selection{
+    background-color: blueviolet;
+    color:blue;
+    
+}
+p::first-line{
+    background-color: aquamarine;
+}
+p::first-letter{
+    background-color: yellow;
+}
+li::marker{
+    content: "☎️";
+}
+h2::before{
+    content: "😴";
+}
+h2::after{
+    content: "📚";
+}
+input::placeholder{
+    background-color: yellow;
+    color: purple;
+}

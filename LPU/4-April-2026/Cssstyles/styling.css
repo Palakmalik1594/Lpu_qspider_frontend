@@ -1,0 +1,52 @@
+/* h1{
+    background-color: antiquewhite;
+    color: red;
+}
+#a{
+    color: blue;
+}
+#b{
+    color: blueviolet;
+}
+#c{
+    color: chartreuse;
+}
+#d{
+    color: brown;
+}
+button{
+    color: chocolate;
+    margin: 0 70px;
+    ;
+    
+}
+#e{
+    color: aquamarine;
+}
+.f{
+    color: blue;
+}
+p{
+    color: blueviolet;
+}
+/* grouping */
+/* #e, .f,p{
+    background-color: beige;
+}
+*{
+    color: black;
+} */ 
+div h1{
+    color: aquamarine;
+}
+/*  <!-- Combinator - child selector --> */
+div>h1{
+    color: purple;
+}
+div+p{
+    color: dodgerblue;
+}
+/*  <!-- Combinator - General selector --> */
+div ~p{
+    color: chocolate;
+}

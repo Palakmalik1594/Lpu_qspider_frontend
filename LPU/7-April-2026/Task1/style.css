@@ -1,0 +1,54 @@
+.box{
+    display: flex;
+    border: 1px solid white;
+    background-color: white;
+    width: 900px;
+    border-radius: 30px;
+    margin: auto;
+    
+    
+}
+.container{
+    display: flex;
+    padding: 0px 100px;
+}
+label,input{
+    display: block;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+h4{
+    color: gray;
+}
+label{
+    color: rgb(14, 14, 92);
+}
+input{
+    height: 25px;
+    width: 400px;
+}
+button{
+    color: white;
+    background-color: rgb(3, 3, 64);
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    width: 100px;
+    margin-left: 320px;
+    margin-top: 50px;
+    
+}
+body{
+    background-color: rgb(216, 229, 235);
+}
+.text-on-image{
+    position: absolute;
+    top: 10px;
+    left: 320px;
+}
+#go{
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-top: 500px;
+}
+

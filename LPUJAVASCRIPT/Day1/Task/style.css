@@ -1,0 +1,28 @@
+
+body{
+    background-color: rgb(247, 215, 173);
+
+}
+h1{
+    background-color: rgb(218, 119, 53);
+    text-align: center;
+}
+#container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; 
+    padding: 20px;
+    background-color: rgb(183, 238, 251);
+    border: 4px solid black;
+    text-align: center;
+    font-size: 14px;
+}
+.buy-btn {
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
